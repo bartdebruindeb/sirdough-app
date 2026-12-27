@@ -45,10 +45,9 @@
     .btn:hover { background: var(--amber-dark); }
 
     .features { background: var(--cream); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 5rem 2rem; }
-    .features h2 { text-align: center; font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 0.5rem; }
-    .features .sub { text-align: center; color: var(--gray); max-width: 560px; margin: 0 auto 3rem; }
-    .grid { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 1.25rem; }
-    .card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 1.5rem; }
+    .features h2 { text-align: center; font-size: clamp(1.7rem, 3.5vw, 2.3rem); margin-bottom: 2.5rem; }
+    .grid { max-width: 1040px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.25rem; }
+    .card { background: var(--white); border: 1px solid var(--border); border-radius: 14px; padding: 1.35rem; }
     .card .icon { width: 42px; height: 42px; border-radius: 10px; background: var(--amber-light); display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 0.9rem; }
     .card h3 { font-size: 1.02rem; font-weight: 500; margin-bottom: 0.3rem; }
     .card p { font-size: 0.93rem; color: var(--gray); }
@@ -61,9 +60,11 @@
     footer a { color: var(--text-muted); }
 
     .lang-en { display: none; }
+    @media (max-width: 900px) { .grid { grid-template-columns: repeat(2, 1fr); } }
     @media (max-width: 600px) {
       .hero { padding: 4.5rem 1.5rem 3.5rem; }
       .features, .cta { padding: 3.5rem 1.25rem; }
+      .grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -80,77 +81,75 @@
 <section class="hero">
   <h1 class="lang-nl">Jouw bakkerij,<br><span>slim georganiseerd</span></h1>
   <h1 class="lang-en">Your bakery,<br><span>smartly organised</span></h1>
-  <p class="lang-nl">Bakkerijsoftware die zich aanpast aan jouw werkwijze, niet andersom. Van het eerste recept tot de factuur in je boekhouding.</p>
-  <p class="lang-en">Bakery software that adapts to the way you work, not the other way around. From the first recipe to the invoice in your books.</p>
-  <a class="btn lang-nl" href="mailto:info@sirdough.com?subject=Kennismaking%20SirDough">Plan een kennismaking</a>
+  <p class="lang-nl">SirDough is software voor bakkerijen. We hebben het samen met een bakkerij ontwikkeld die er dagelijks mee werkt.</p>
+  <p class="lang-en">SirDough is software for bakeries. We built it together with a bakery that uses it every day.</p>
+  <a class="btn lang-nl" href="mailto:info@sirdough.com?subject=Kennismaking%20SirDough">Neem contact op</a>
   <a class="btn lang-en" href="mailto:info@sirdough.com?subject=Introduction%20SirDough">Get in touch</a>
 </section>
 
 <section class="features">
-  <h2 class="lang-nl">Alles wat je bakkerij draaiende houdt</h2>
-  <h2 class="lang-en">Everything that keeps your bakery running</h2>
-  <p class="sub lang-nl">Eén plek voor de keuken, de winkels, je klanten en je administratie.</p>
-  <p class="sub lang-en">One place for the bakehouse, your shops, your customers and your books.</p>
+  <h2 class="lang-nl">Wat SirDough doet</h2>
+  <h2 class="lang-en">What SirDough does</h2>
 
   <div class="grid">
     <div class="card">
       <div class="icon">📖</div>
       <h3 class="lang-nl">Recepten</h3><h3 class="lang-en">Recipes</h3>
-      <p class="lang-nl">Al je recepten centraal, met hoeveelheden die automatisch meeschalen met de productie.</p>
-      <p class="lang-en">All your recipes in one place, with quantities that scale automatically with production.</p>
+      <p class="lang-nl">Je recepten staan erin. Hoeveel deeg je nodig hebt, wordt uitgerekend op basis van de bestellingen.</p>
+      <p class="lang-en">Your recipes are stored in it. How much dough you need is worked out from the orders.</p>
     </div>
     <div class="card">
       <div class="icon">📋</div>
-      <h3 class="lang-nl">Dagproductie in één overzicht</h3><h3 class="lang-en">Daily production at a glance</h3>
-      <p class="lang-nl">Wat er vandaag gebakken moet worden, opgeteld uit alle bestellingen en winkels.</p>
-      <p class="lang-en">What needs baking today, totalled across every order and shop.</p>
+      <h3 class="lang-nl">Dagproductie</h3><h3 class="lang-en">Daily production</h3>
+      <p class="lang-nl">Per dag zie je wat er gebakken moet worden, opgeteld over alle klanten en winkels.</p>
+      <p class="lang-en">For each day you see what needs baking, added up over all customers and shops.</p>
     </div>
     <div class="card">
       <div class="icon">🏪</div>
       <h3 class="lang-nl">Meerdere winkels</h3><h3 class="lang-en">Multiple shops</h3>
-      <p class="lang-nl">Plan de productie voor al je verkooppunten per dag, vanuit één systeem.</p>
-      <p class="lang-en">Plan daily production for all your outlets from a single system.</p>
+      <p class="lang-nl">Per winkel vul je in wat er die dag nodig is. Dat telt automatisch mee in de productie.</p>
+      <p class="lang-en">For each shop you fill in what's needed that day, and it's counted in production automatically.</p>
     </div>
     <div class="card">
       <div class="icon">🛒</div>
       <h3 class="lang-nl">Klantbestellingen</h3><h3 class="lang-en">Customer orders</h3>
-      <p class="lang-nl">Zakelijke klanten bestellen zelf online, eenmalig of als vaste bestelling.</p>
-      <p class="lang-en">Business customers order online themselves, one-off or as a standing order.</p>
+      <p class="lang-nl">Zakelijke klanten krijgen een eigen login. Ze bestellen zelf, los of met een vaste bestelling per week.</p>
+      <p class="lang-en">Business customers get their own login. They order themselves, one-off or with a fixed weekly order.</p>
     </div>
     <div class="card">
       <div class="icon">🚚</div>
       <h3 class="lang-nl">Bezorging</h3><h3 class="lang-en">Delivery</h3>
-      <p class="lang-nl">Bezorglijsten en routes per dag, direct te openen op de telefoon van de bezorger.</p>
-      <p class="lang-en">Daily delivery lists and routes, ready to open on the driver's phone.</p>
+      <p class="lang-nl">Een bezorglijst per dag, met een route die je op je telefoon in Google Maps opent.</p>
+      <p class="lang-en">A delivery list for each day, with a route you open in Google Maps on your phone.</p>
     </div>
     <div class="card">
       <div class="icon">🧾</div>
       <h3 class="lang-nl">Pakbonnen</h3><h3 class="lang-en">Packing slips</h3>
-      <p class="lang-nl">Pakbonnen worden automatisch aangemaakt en naar je klanten gestuurd.</p>
-      <p class="lang-en">Packing slips are generated automatically and sent to your customers.</p>
+      <p class="lang-nl">Bij het afleveren pas je zo nodig de aantallen aan, en de klant krijgt de pakbon per mail.</p>
+      <p class="lang-en">On delivery you can adjust the quantities if needed, and the customer gets the packing slip by email.</p>
     </div>
     <div class="card">
       <div class="icon">🔗</div>
       <h3 class="lang-nl">Koppeling met Exact Online</h3><h3 class="lang-en">Exact Online integration</h3>
-      <p class="lang-nl">Facturen gaan rechtstreeks naar je boekhouding. Geen dubbel werk meer.</p>
-      <p class="lang-en">Invoices go straight into your accounting. No more double entry.</p>
+      <p class="lang-nl">Facturen maak je per week aan. Ze komen direct in Exact Online terecht, dus je hoeft niets over te typen.</p>
+      <p class="lang-en">You create invoices per week. They go straight into Exact Online, so there's nothing to retype.</p>
     </div>
     <div class="card">
       <div class="icon">🧩</div>
-      <h3 class="lang-nl">Op maat gemaakt</h3><h3 class="lang-en">Made to measure</h3>
-      <p class="lang-nl">Elke bakkerij werkt anders. SirDough wordt ingericht op jouw producten, processen en klanten.</p>
-      <p class="lang-en">Every bakery works differently. SirDough is set up around your products, processes and customers.</p>
+      <h3 class="lang-nl">Op maat</h3><h3 class="lang-en">Made to fit</h3>
+      <p class="lang-nl">We richten SirDough in op jouw bakkerij. Mis je iets, dan kijken we of we het kunnen bouwen.</p>
+      <p class="lang-en">We set SirDough up for your bakery. If something's missing, we'll see if we can build it.</p>
     </div>
   </div>
 </section>
 
 <section class="cta">
-  <h2 class="lang-nl">Benieuwd wat het voor jouw bakkerij kan doen?</h2>
-  <h2 class="lang-en">Curious what it could do for your bakery?</h2>
-  <p class="lang-nl">Vertel ons hoe jouw bakkerij werkt. We laten je graag zien wat er mogelijk is.</p>
-  <p class="lang-en">Tell us how your bakery works. We'd be happy to show you what's possible.</p>
-  <a class="btn lang-nl" href="mailto:info@sirdough.com?subject=Kennismaking%20SirDough">Neem contact op</a>
-  <a class="btn lang-en" href="mailto:info@sirdough.com?subject=Introduction%20SirDough">Contact us</a>
+  <h2 class="lang-nl">Interesse?</h2>
+  <h2 class="lang-en">Interested?</h2>
+  <p class="lang-nl">Stuur een mail naar <a href="mailto:info@sirdough.com">info@sirdough.com</a>, dan maken we een afspraak.</p>
+  <p class="lang-en">Send an email to <a href="mailto:info@sirdough.com">info@sirdough.com</a> and we'll arrange a time to meet.</p>
+  <a class="btn lang-nl" href="mailto:info@sirdough.com?subject=Kennismaking%20SirDough">Mail ons</a>
+  <a class="btn lang-en" href="mailto:info@sirdough.com?subject=Introduction%20SirDough">Email us</a>
 </section>
 
 <footer>
