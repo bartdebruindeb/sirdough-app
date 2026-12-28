@@ -63,7 +63,7 @@ export default function PrivacyPage() {
         <ul style={{ paddingLeft: 20, margin: "0 0 8px" }}>
           <li style={li}><strong>Exact Online</strong> — voor facturatie en boekhouding (naam, e-mailadres, KvK-nummer en factuurgegevens);</li>
           <li style={li}><strong>Resend</strong> — voor het versturen van e-mails (naam, e-mailadres en bestel-/bezorggegevens);</li>
-          <li style={li}><strong>Onze hostingprovider</strong> — voor opslag en verwerking van gegevens in een datacenter binnen de EU.</li>
+          <li style={li}><strong>Onze hosting- en back-upproviders</strong> — voor opslag en verwerking van gegevens, en versleutelde back-ups, in datacenters binnen de EU.</li>
         </ul>
         <p style={p}>Wij verkopen uw gegevens nooit en gebruiken ze niet voor advertenties.</p>
 
